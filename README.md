@@ -88,7 +88,7 @@
 
 <h2>Database</h2>
 <p align="left">
-    <a href="" target="_blank" rel="noreferrer">
+    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MySQL-Dark.svg" width="60 height="60"/>
     </a>
   <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
