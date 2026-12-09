@@ -4,7 +4,7 @@
     alt="Typing intro"
   />
 </p>
-<h2 align="center">I'm a Fifth-Semester AI Student at JKU LINZ<br>Focusing on Data Science / ML Engineering</h2>
+<h2 align="center">I'm a Fifth-Semester AI Student at JKU LINZ<br>Focusing on Software Development, ML Engineering and Cloud Computing </h2>
 
 <h1 align="left">My Tech Stack</h1>
 
